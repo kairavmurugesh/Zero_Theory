@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Patient uploads and generated heatmaps
+backend/uploads/*
+backend/heatmaps/*
+
+# Preserve empty directories
+!backend/uploads/.gitkeep
+!backend/heatmaps/.gitkeep
+
+# Local editor settings
+.vscode/
