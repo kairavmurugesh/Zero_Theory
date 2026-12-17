@@ -1,29 +1,37 @@
-# Python cache
+# Python
+.venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Virtual environments
-venv/
-.venv/
+# macOS
+.DS_Store
 
-# Environment variables and secrets
+# ML models and datasets
+*.pt
+*.pth
+*.ckpt
+*.dcm
+ml/test_data/
+ml/outputs/
+
+# Generated images
+backend/uploads/
+backend/heatmaps/
+
+# Environment variables
+.env
+
+# Backend
+venv/
+backend/venv/
 .env
 .env.*
 !.env.example
-
-# Local databases
 *.db
 *.sqlite
 *.sqlite3
-
-# Patient uploads and generated heatmaps
 backend/uploads/*
 backend/heatmaps/*
-
-# Preserve empty directories
 !backend/uploads/.gitkeep
 !backend/heatmaps/.gitkeep
-
-# Local editor settings
-.vscode/
