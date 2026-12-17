@@ -1,8 +1,28 @@
+
 @import "tailwindcss";
+
+/* =================================
+   TRIAX DESIGN SYSTEM
+   MONOCHROME + BURNT ORANGE
+================================= */
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0a0a0a;
+
+  --primary: #f97316;
+  --primary-hover: #ea580c;
+  --primary-light: #fff0e6;
+
+  --surface: #f5f5f5;
+  --border: #e5e5e5;
+
+  --text-primary: #0a0a0a;
+  --text-secondary: #737373;
+
+  --critical: #dc2626;
+  --high: #d97706;
+  --success: #16a34a;
 }
 
 @theme inline {
@@ -12,15 +32,185 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
 }
 
 body {
+  min-height: 100vh;
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FORM ELEMENTS */
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(249, 115, 22, 0.25);
+  outline-offset: 2px;
+}
+
+/* CARDS */
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.035);
+}
+
+/* HEADINGS */
+
+.eyebrow {
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.section-title {
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+/* INPUT LABELS */
+
+.field-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #404040;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INPUT FIELDS */
+
+.field {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: #ffffff;
+  padding: 12px 14px;
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field::placeholder {
+  color: #a3a3a3;
+}
+
+.field:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.10);
+}
+
+/* PRIMARY BUTTON */
+
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border-radius: 11px;
+  background: var(--primary);
+
+  padding: 13px 18px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+
+  box-shadow: 0 3px 8px rgba(249, 115, 22, 0.16);
+
+  transition: background 0.15s, transform 0.15s;
+}
+
+.primary-btn:hover {
+  background: var(--primary-hover);
+}
+
+.primary-btn:active {
+  transform: translateY(1px);
+}
+
+/* SECONDARY BUTTON */
+
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--border);
+  border-radius: 11px;
+
+  background: #ffffff;
+  padding: 12px 16px;
+
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.secondary-btn:hover {
+  border-color: #bdbdbd;
+  background: #f5f5f5;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #bdbdbd;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #737373;
+}
+
+/* SELECTION */
+
+::selection {
+  background: #fed7aa;
+  color: #0a0a0a;
 }
