@@ -21,3 +21,17 @@ backend/heatmaps/
 
 # Environment variables
 .env
+
+# Backend
+venv/
+backend/venv/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/*
+backend/heatmaps/*
+!backend/uploads/.gitkeep
+!backend/heatmaps/.gitkeep
