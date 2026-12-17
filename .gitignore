@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# ML models and datasets
+*.pt
+*.pth
+*.ckpt
+*.dcm
+ml/test_data/
+ml/outputs/
+
+# Generated images
+backend/uploads/
+backend/heatmaps/
+
+# Environment variables
+.env
